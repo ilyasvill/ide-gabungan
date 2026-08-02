@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">IDE-Gabungan</string>
+    <string name="title_activity_main">IDE-Gabungan</string>
+    <string name="package_name">com.ide.gabungan</string>
+    <string name="custom_url_scheme">com.ide.gabungan</string>
+</resources>
